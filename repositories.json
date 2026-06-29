@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "agid-related-repositories-v0.1",
+  "repository": "agid-oceania-polynesia-index",
+  "relatedRepositories": [
+    {
+      "repository": "agid-country-nu",
+      "kind": "country-parent",
+      "region": "polynesia",
+      "countryCode": "NU",
+      "countryName": "Niue",
+      "parentRepository": "agid-oceania-polynesia-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Niue; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-pn",
+      "kind": "country-parent",
+      "region": "polynesia",
+      "countryCode": "PN",
+      "countryName": "Pitcairn Islands",
+      "parentRepository": "agid-oceania-polynesia-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Pitcairn Islands; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-tk",
+      "kind": "country-parent",
+      "region": "polynesia",
+      "countryCode": "TK",
+      "countryName": "Tokelau",
+      "parentRepository": "agid-oceania-polynesia-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Tokelau; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-wf",
+      "kind": "country-parent",
+      "region": "polynesia",
+      "countryCode": "WF",
+      "countryName": "Wallis and Futuna",
+      "parentRepository": "agid-oceania-polynesia-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Wallis and Futuna; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-tf",
+      "kind": "country-parent",
+      "region": "polynesia",
+      "countryCode": "TF",
+      "countryName": "French Southern and Antarctic Lands",
+      "parentRepository": "agid-oceania-polynesia-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for French Southern and Antarctic Lands; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-cl-ei",
+      "kind": "country-parent",
+      "region": "polynesia",
+      "countryCode": "CL-EI",
+      "countryName": "Easter Island",
+      "parentRepository": "agid-oceania-polynesia-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Easter Island; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-bv",
+      "kind": "country-parent",
+      "region": "polynesia",
+      "countryCode": "BV",
+      "countryName": "Bouvet Island",
+      "parentRepository": "agid-oceania-polynesia-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Bouvet Island; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "agid-index-repository-manifest-v0.1",
+  "repository": "agid-oceania-polynesia-index",
+  "kind": "region-index",
+  "owner": "dawnportinfo-design",
+  "canonicalContinent": "oceania",
+  "region": "polynesia",
+  "stage": "wave-0-index",
+  "dataReady": true,
+  "sourcePlanVersion": "agid-oceania-repository-creation-plan-v1",
+  "generatedAt": "2026-06-29T04:38:23.701Z",
+  "privacy": {
+    "rawAddressStorage": false,
+    "recipientStorage": false,
+    "precisePrivateCoordinates": false,
+    "witnessMaterial": false,
+    "privateKeys": false
+  },
+  "relatedRepositories": [
+    {
+      "repository": "agid-country-nu",
+      "kind": "country-parent",
+      "countryCode": "NU",
+      "countryName": "Niue",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-pn",
+      "kind": "country-parent",
+      "countryCode": "PN",
+      "countryName": "Pitcairn Islands",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-tk",
+      "kind": "country-parent",
+      "countryCode": "TK",
+      "countryName": "Tokelau",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-wf",
+      "kind": "country-parent",
+      "countryCode": "WF",
+      "countryName": "Wallis and Futuna",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-tf",
+      "kind": "country-parent",
+      "countryCode": "TF",
+      "countryName": "French Southern and Antarctic Lands",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-cl-ei",
+      "kind": "country-parent",
+      "countryCode": "CL-EI",
+      "countryName": "Easter Island",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-bv",
+      "kind": "country-parent",
+      "countryCode": "BV",
+      "countryName": "Bouvet Island",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    }
+  ]
+}
